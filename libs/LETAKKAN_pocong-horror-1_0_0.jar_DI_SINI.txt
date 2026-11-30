@@ -1,1 +1,0 @@
-Taruh file pocong-horror-1_0_0.jar di folder ini (libs/). Kalau sudah ada di repo lama, nggak perlu diganti.
